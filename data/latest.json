@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-01 05:34",
+ "build_time": "2026-12-02 03:35",
  "summary": {
   "green": 38,
   "yellow": 3,
@@ -12,7 +12,7 @@
    "value_label": "月度 · 年增率",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -109,7 +109,7 @@
    "value_label": "月度核心 · 年增率",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-25",
    "history": [
     {
@@ -206,7 +206,7 @@
    "value_label": "2026 Q3　季度 · 年增率（RBA 正式引用版）",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-28",
    "history": [
     {
@@ -325,7 +325,7 @@
    "value_label": "2026 Q3　季度核心 · 年增率（RBA 首選）",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-28",
    "history": [
     {
@@ -442,7 +442,7 @@
    "value_label": "2026 Q3　季度核心 · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-28",
    "history": [
     {
@@ -559,7 +559,7 @@
    "value_label": "2026 Q3　最終需求(排除出口) · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-30",
    "history": [
     {
@@ -676,7 +676,7 @@
    "value_label": "2026 Q3　出口物價 · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-29",
    "history": [
     {
@@ -927,7 +927,7 @@
    "value_label": "2026 Q3　受僱者家庭 · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-04",
    "history": [
     {
@@ -1044,7 +1044,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -1161,7 +1161,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -1278,7 +1278,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -1397,7 +1397,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -1714,7 +1714,7 @@
    "value_label": "2026 Q3",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-10-01",
    "history": [
     {
@@ -1833,7 +1833,7 @@
    "value_label": "",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-19",
    "history": [
     {
@@ -1950,7 +1950,7 @@
    "value_label": "2026 Q1　淨海外移民(季)",
    "asof": "2026-01-01",
    "asof_label": "",
-   "age_days": 242,
+   "age_days": 243,
    "new_since": "2026-09-19",
    "history": [
     {
@@ -2069,7 +2069,7 @@
    "value_label": "指數（季調，2019=100）",
    "asof": "2026-09-01",
    "asof_label": "",
-   "age_days": 60,
+   "age_days": 61,
    "new_since": "2026-10-06",
    "history": [
     {
@@ -2182,7 +2182,7 @@
    "also": {},
    "status": "yellow",
    "notes": [
-    "期別結束後已 60 天仍未更新（正常應在 50 天內）"
+    "期別結束後已 61 天仍未更新（正常應在 50 天內）"
    ],
    "note": "連續 5 期走升、創近 24 期新高",
    "source_label": "ANZ-Indeed 官方 xlsx",
@@ -2196,7 +2196,7 @@
    "value_label": "2026 Q3　總指數 · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-18",
    "history": [
     {
@@ -2315,7 +2315,7 @@
    "value_label": "2026 Q3　私部門 · 年增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-18",
    "history": [
     {
@@ -2459,7 +2459,7 @@
    "value_label": "2026 Q2　實質 GDP · 季增率",
    "asof": "2026-04-01",
    "asof_label": "",
-   "age_days": 152,
+   "age_days": 153,
    "new_since": "2026-09-02",
    "history": [
     {
@@ -2578,7 +2578,7 @@
    "value_label": "總支出 · 年增率",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-30",
    "history": [
     {
@@ -2697,7 +2697,7 @@
    "value_label": "2026 Q3　實際支出 · 季增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-26",
    "history": [
     {
@@ -2816,7 +2816,7 @@
    "value_label": "貨物貿易差額(季調)",
    "asof": "2026-09-01",
    "asof_label": "",
-   "age_days": 60,
+   "age_days": 61,
    "new_since": "2026-11-05",
    "history": [
     {
@@ -2933,7 +2933,7 @@
    "value_label": "六個月年化成長率（相對趨勢）",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-18",
    "history": [
     {
@@ -2966,7 +2966,7 @@
    "value_label": "2026 Q3　營業毛利 · 季增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-30",
    "history": [
     {
@@ -3116,18 +3116,14 @@
    "bond_dir": 1
   },
   "building_approvals": {
-   "value": -1.7122920021470756,
-   "value_fmt": "-1.7%",
+   "value": -0.6071610962946172,
+   "value_fmt": "-0.6%",
    "value_label": "住宅核准戶數(原始) · 年增率",
-   "asof": "2026-09-01",
+   "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 60,
-   "new_since": "2026-11-02",
+   "age_days": 31,
+   "new_since": "2026-12-02",
    "history": [
-    {
-     "date": "2024-10-01",
-     "value": 18.566990547954255
-    },
     {
      "date": "2024-11-01",
      "value": 0.600467732760257
@@ -3162,11 +3158,11 @@
     },
     {
      "date": "2025-07-01",
-     "value": 10.10064485023805
+     "value": 10.160911227626102
     },
     {
      "date": "2025-08-01",
-     "value": 2.6648721399730846
+     "value": 2.678331090174968
     },
     {
      "date": "2025-09-01",
@@ -3174,80 +3170,80 @@
     },
     {
      "date": "2025-10-01",
-     "value": -2.0793845467722116
+     "value": -1.7560486118853857
     },
     {
      "date": "2025-11-01",
-     "value": 16.74415682332244
+     "value": 16.75672279467202
     },
     {
      "date": "2025-12-01",
-     "value": 6.013409694091343
+     "value": 6.027378125436522
     },
     {
      "date": "2026-01-01",
-     "value": -19.668193078597707
+     "value": -19.52556114405826
     },
     {
      "date": "2026-02-01",
-     "value": 18.369732390033832
+     "value": 18.382036296524152
     },
     {
      "date": "2026-03-01",
-     "value": 15.342570230074992
+     "value": 15.39977119613576
     },
     {
      "date": "2026-04-01",
-     "value": 20.252215405589634
+     "value": 20.299931833674158
     },
     {
      "date": "2026-05-01",
-     "value": 2.563950029744211
+     "value": 2.9030339083878642
     },
     {
      "date": "2026-06-01",
-     "value": 15.452952196772829
+     "value": 15.477125762978194
     },
     {
      "date": "2026-07-01",
-     "value": 5.594175926432765
+     "value": 5.886536462607372
     },
     {
      "date": "2026-08-01",
-     "value": 12.565547981122172
+     "value": 12.609778476864598
     },
     {
      "date": "2026-09-01",
-     "value": -1.7122920021470756
+     "value": -1.2130971551261416
+    },
+    {
+     "date": "2026-10-01",
+     "value": -0.6071610962946172
     }
    ],
    "extras": {
-    "核准戶數(原始,戶)": 18311.0,
-    "月增率(原始)": 6.6
+    "核准戶數(原始,戶)": 17516.0,
+    "月增率(原始)": -4.8
    },
    "extras_history": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 12 百分位",
+   "note": "位於近 24 期的第 17 百分位",
    "source_label": "ABS BA_GCCSA",
    "unit": "%",
    "display": "yoy",
    "bond_dir": 1
   },
   "residential_property_price_index": {
-   "value": 1100.4,
-   "value_fmt": "1,100.4千澳元",
-   "value_label": "2026 Q2　住宅平均價格(季)",
-   "asof": "2026-04-01",
+   "value": 1050.2,
+   "value_fmt": "1,050.2千澳元",
+   "value_label": "2026 Q3　住宅平均價格(季)",
+   "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 152,
-   "new_since": "2026-09-19",
+   "age_days": 62,
+   "new_since": "2026-12-02",
    "history": [
-    {
-     "date": "2020-07-01",
-     "value": 706.7
-    },
     {
      "date": "2020-10-01",
      "value": 738.9
@@ -3334,22 +3330,26 @@
     },
     {
      "date": "2026-01-01",
-     "value": 1108.6
+     "value": 1114.5
     },
     {
      "date": "2026-04-01",
-     "value": 1100.4
+     "value": 1089.6
+    },
+    {
+     "date": "2026-07-01",
+     "value": 1050.2
     }
    ],
    "extras": {
-    "住宅存量總值(百萬澳元)": 12688857.0,
-    "住宅戶數(千戶)": 11531.1
+    "住宅存量總值(百萬澳元)": 12155539.0,
+    "住宅戶數(千戶)": 11574.4
    },
    "extras_history": {},
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 96 百分位",
+   "note": "位於近 24 期的第 83 百分位",
    "source_label": "ABS RES_DWELL_ST",
    "unit": "千澳元",
    "display": "level",
@@ -3361,7 +3361,7 @@
    "value_label": "2026 Q3　新承作房貸金額 · 季增率",
    "asof": "2026-07-01",
    "asof_label": "",
-   "age_days": 61,
+   "age_days": 62,
    "new_since": "2026-11-11",
    "history": [
     {
@@ -3478,7 +3478,7 @@
    "value_label": "2026 Q2　開工戶數(季)",
    "asof": "2026-04-01",
    "asof_label": "",
-   "age_days": 152,
+   "age_days": 153,
    "new_since": "2026-10-07",
    "history": [
     {
@@ -3597,7 +3597,7 @@
    "value_label": "本財年全年預算估計（赤字為負）",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-27",
    "history": [
     {
@@ -3630,7 +3630,7 @@
    "value_label": "本財年迄今累計（赤字為負）",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-27",
    "history": [
     {
@@ -3663,7 +3663,7 @@
    "value_label": "淨負債（月度財政帳口徑）",
    "asof": "2026-10-01",
    "asof_label": "",
-   "age_days": 30,
+   "age_days": 31,
    "new_since": "2026-11-27",
    "history": [
     {
@@ -4060,15 +4060,11 @@
    "value": 4.85,
    "value_fmt": "4.85%",
    "value_label": "現金利率目標",
-   "asof": "2026-11-27",
+   "asof": "2026-11-30",
    "asof_label": "",
-   "age_days": 3,
+   "age_days": 1,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-10-27",
-     "value": 4.6
-    },
     {
      "date": "2026-10-28",
      "value": 4.6
@@ -4160,6 +4156,10 @@
     {
      "date": "2026-11-27",
      "value": 4.85
+    },
+    {
+     "date": "2026-11-30",
+     "value": 4.85
     }
    ],
    "extras": {
@@ -4181,7 +4181,7 @@
    "value_label": "總信貸(排除金融業) · 年增率",
    "asof": "2026-10-31",
    "asof_label": "",
-   "age_days": 0,
+   "age_days": 1,
    "new_since": "2026-11-30",
    "history": [
     {
