@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-04 11:21",
+ "build_time": "2026-12-04 14:08",
  "summary": {
   "green": 38,
   "yellow": 3,
@@ -4163,7 +4163,7 @@
     }
    ],
    "extras": {
-    "ES餘額($m)": 163941.0
+    "ES餘額($m)": 157367.0
    },
    "extras_history": {},
    "also": {},
@@ -4297,18 +4297,14 @@
    "bond_dir": 1
   },
   "rba_balance_sheet_bond_holdings": {
-   "value": 353482.0,
-   "value_fmt": "353,482$m",
+   "value": 347986.0,
+   "value_fmt": "347,986$m",
    "value_label": "總資產",
-   "asof": "2026-11-25",
+   "asof": "2026-12-02",
    "asof_label": "",
-   "age_days": 3,
-   "new_since": "2026-11-27",
+   "age_days": 0,
+   "new_since": "2026-12-04",
    "history": [
-    {
-     "date": "2026-06-17",
-     "value": 361673.0
-    },
     {
      "date": "2026-06-24",
      "value": 366889.0
@@ -4400,6 +4396,10 @@
     {
      "date": "2026-11-25",
      "value": 353482.0
+    },
+    {
+     "date": "2026-12-02",
+     "value": 347986.0
     }
    ],
    "extras": {},
@@ -4407,7 +4407,7 @@
    "also": {},
    "status": "green",
    "notes": [],
-   "note": "位於近 24 期的第 38 百分位",
+   "note": "位於近 24 期的第 29 百分位",
    "source_label": "RBA A1 ARBAATAW",
    "unit": "$m",
    "display": "level",
