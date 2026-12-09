@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-10 03:10",
+ "build_time": "2026-12-10 07:35",
  "summary": {
   "green": 35,
   "yellow": 6,
@@ -4069,15 +4069,11 @@
    "value": 4.85,
    "value_fmt": "4.85%",
    "value_label": "現金利率目標",
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "asof_label": "",
-   "age_days": 1,
+   "age_days": 0,
    "new_since": "",
    "history": [
-    {
-     "date": "2026-11-05",
-     "value": 4.85
-    },
     {
      "date": "2026-11-06",
      "value": 4.85
@@ -4168,6 +4164,10 @@
     },
     {
      "date": "2026-12-08",
+     "value": 4.85
+    },
+    {
+     "date": "2026-12-09",
      "value": 4.85
     }
    ],
