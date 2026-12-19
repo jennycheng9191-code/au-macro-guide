@@ -1,5 +1,5 @@
 {
- "build_time": "2026-12-19 18:54",
+ "build_time": "2026-12-19 22:36",
  "summary": {
   "green": 35,
   "yellow": 6,
@@ -2054,9 +2054,7 @@
      "value": 44.7
     }
    ],
-   "extras": {
-    "常住人口(千人)": 27991.0
-   },
+   "extras": {},
    "extras_history": {},
    "also": {},
    "status": "green",
