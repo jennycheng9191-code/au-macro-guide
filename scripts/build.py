@@ -257,11 +257,15 @@ def main() -> int:
     out = {
         "build_time": datetime.now(TPE).strftime("%Y-%m-%d %H:%M"),
         "summary": tally,
+        # 整個來源停擺時記在這裡，讓 workflow 的防呆步驟能分辨「來源掛了」跟「程式壞了」
+        "source_outage": ["ABS"] if abs_api.DOWN else [],
         "cards": cards,
     }
     write_json(DATA / "latest.json", out)
     write_json(DATA / "scraped_history.json", scraped_hist)
     print(f"\n完成：綠燈 {tally['green']} / 黃燈 {tally['yellow']} / 未取得 {tally['gray']}")
+    if abs_api.DOWN:
+        print("注意：ABS Data API 本次回傳伺服器錯誤（5xx），ABS 卡一律沿用前值")
     return 0
 
 
