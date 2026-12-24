@@ -25,6 +25,19 @@ ACCEPT_CSV = "application/vnd.sdmx.data+csv"
 
 _cache: dict[str, list[dict]] = {}
 
+# 2026-12-23 踩坑：ABS Data API 整天回 503（伺服器端停擺），26 張 ABS 卡每張都
+# 照樣重試 3 次，一次排程白耗 5 分多鐘，log 也只看到一長串 traceback。
+# 改成斷路器：連續 SERVER_DOWN_AFTER 個 dataflow 都是 5xx，就判定 ABS 整站掛掉，
+# 這次排程剩下的 ABS 卡直接略過（沿用前值），並把 DOWN 設起來給 build.py 記錄。
+SERVER_DOWN_AFTER = 3
+DOWN = False
+_server_errors = 0
+
+
+def _is_server_error(e: Exception) -> bool:
+    msg = str(e)
+    return any(f"{c} Server Error" in msg for c in (500, 502, 503, 504))
+
 
 def _url(dataflow: str, key: str, start: str | None) -> str:
     # key 空字串代表整個 dataflow；有 key 時才縮範圍
@@ -37,7 +50,18 @@ def rows(dataflow: str, key: str = "", start: str | None = None) -> list[dict]:
     ck = f"{dataflow}|{key}|{start}"
     if ck in _cache:
         return _cache[ck]
-    txt = get_text(_url(dataflow, key, start), headers={"Accept": ACCEPT_CSV})
+    global DOWN, _server_errors
+    if DOWN:
+        raise RuntimeError("ABS Data API 本次排程已判定暫停服務（連續 5xx），略過")
+    try:
+        txt = get_text(_url(dataflow, key, start), headers={"Accept": ACCEPT_CSV})
+    except Exception as e:                # noqa: BLE001
+        if _is_server_error(e):
+            _server_errors += 1
+            if _server_errors >= SERVER_DOWN_AFTER:
+                DOWN = True
+        raise
+    _server_errors = 0
     if txt.strip() == "NoRecordsFound":
         _cache[ck] = []
         return []
