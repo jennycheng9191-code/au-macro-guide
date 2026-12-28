@@ -225,6 +225,24 @@ def case_ft_pt_extras_keep_history():
             f"這些子項沒有 history: true → {missing or '找不到全職／兼職兩個子項'}")
 
 
+def case_gate_planned_outage():
+    """公告停機時段內不寄失敗信；時段外、或別的來源也壞了，一定要照常報錯。"""
+    from datetime import datetime
+    import gate
+    win = {"ABS": [{"from": "2026-12-23T00:00:00+11:00",
+                    "until": "2027-01-04T09:00:00+11:00", "note": "測試"}]}
+    inside = datetime.fromisoformat("2026-12-28T10:00:00+00:00")
+    after = datetime.fromisoformat("2027-01-03T22:00:00+00:00")   # 剛好 09:00 坎培拉
+
+    def run(green, outage, now):
+        return gate.decide({"summary": {"green": green}, "source_outage": outage}, win, now)[0]
+
+    got = [run(39, [], inside), run(10, ["ABS"], inside), run(10, ["ABS"], after),
+           run(7, ["ABS"], inside), run(10, [], inside)]
+    want = [gate.OK, gate.HOLD, gate.FAIL, gate.FAIL, gate.FAIL]
+    return got == want, f"{got}，應為 {want}"
+
+
 CASES = [
     ("缺漏月份時基期靠日期對齊", case_missing_month),
     ("基期不存在時跳過該點",     case_no_phantom_base),
@@ -237,6 +255,7 @@ CASES = [
     ("MI 頭條句四種語序",        case_mi_headline_sentence_forms),
     ("Westpac description 兩個坑", case_westpac_description_forms),
     ("全職／兼職子項留歷史",     case_ft_pt_extras_keep_history),
+    ("公告停機只略過該略過的",   case_gate_planned_outage),
 ]
 
 
