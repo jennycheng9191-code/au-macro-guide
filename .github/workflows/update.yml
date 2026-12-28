@@ -24,6 +24,7 @@ on:
     paths:                  # 改到抓取邏輯時自動重跑一次驗證
       - 'scripts/**'
       - 'data/mapping.json'
+      - 'data/planned_outages.json'
       - '.github/workflows/update.yml'
 
 permissions:
@@ -62,47 +63,31 @@ jobs:
         run: |
           for attempt in 1 2; do
             python scripts/build.py
-            green=$(python -c "import json;print(json.load(open('data/latest.json',encoding='utf-8'))['summary']['green'])")
-            [ "$green" -ge 30 ] && break
+            code=0; python scripts/gate.py || code=$?
+            # 0＝可發布、2＝公告停機中，都不必重抓
+            [ "$code" -ne 1 ] && break
             if [ "$attempt" -eq 1 ]; then
-              echo "::warning::綠燈只有 $green 張，10 分鐘後重抓一次"
+              echo "::warning::這次抓取未達發布門檻，10 分鐘後重抓一次"
               git checkout -- data/latest.json data/scraped_history.json
               sleep 600
             fi
           done
 
       - name: 檢查產出是否可用
-        # 防呆：如果多數卡片都掛掉（例如金鑰過期），就讓流程失敗並保留舊資料，
-        # 不要把一份幾乎全空的 latest.json 推上去
+        # 防呆：多數卡片都掛掉時（例如來源改版）讓流程失敗並保留舊資料，
+        # 不要把一份幾乎全空的 latest.json 推上去。門檻與理由寫在 scripts/gate.py。
+        # 來源在公告停機時段內（data/planned_outages.json）則保留舊資料、但不算失敗。
         run: |
-          python - <<'PY'
-          import json, sys
-          d = json.load(open("data/latest.json", encoding="utf-8"))
-          s = d["summary"]
-          total = sum(s.values())
-          print(f"綠燈 {s['green']} / 黃燈 {s['yellow']} / 未取得 {s['gray']}（共 {total}）")
-          # 2026-09-06 起：41 張卡。穩定狀態綠燈 **39**——不是 40：
-          # 消費者通膨預期（月）的 Melbourne Institute 在 **Actions 的 IP 上必然 403**
-          # （Cloudflare 擋 datacenter 網段，四個偽裝設定檔全試過都一樣；
-          #   本機住宅 IP 則穩定 200）。排程時這張卡會沿用前值並亮黃燈，
-          # 值要前進得靠本機跑 build.py 再推。同指標的季度版走 RBA G3，不受影響。
-          #
-          # 門檻設 30：留 9 張的緩衝，容得下「一整個來源當天掛掉」的最壞情況
-          # （ABS 26 張以外最大的一群是 AOFM 3＋財政 3＋Westpac 2＋ANZ 1），
-          # 但擋得住 ABS 整批掛掉那種真正的異常。
-          # 沿革：20（30 張自動化）→ 28（38 張）→ 29（39 張）→ 30（41 張，穩定綠 39）。
-          # **接新卡或刪卡後必須跟著重算**——門檻沒跟上的話，
-          # 就算一半來源掛了也不會有人發現。
-          if s["green"] < 30:
-              if "ABS" in d.get("source_outage", []):
-                  print("::error::ABS Data API 暫停服務（伺服器回 5xx），屬來源端問題、不是程式錯誤。"
-                        "已保留上一版資料，ABS 恢復後下一次排程會自動補上")
-              else:
-                  print("::error::綠燈少於 30 張，判定抓取異常，中止更新以保留上一版資料")
-              sys.exit(1)
-          PY
+          code=0; python scripts/gate.py || code=$?
+          if [ "$code" -eq 2 ]; then
+            git checkout -- data/latest.json data/scraped_history.json
+            echo "HOLD=1" >> "$GITHUB_ENV"
+          elif [ "$code" -ne 0 ]; then
+            exit 1
+          fi
 
       - name: 提交變更
+        if: env.HOLD != '1'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
